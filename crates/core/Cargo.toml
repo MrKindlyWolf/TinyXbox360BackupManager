@@ -39,7 +39,7 @@ sevenz-rust2 = { version = "0.21.3", default-features = false }
 # writes RARs nor takes a password). `parallel` is left out too: it only
 # serves `extract_to_parallel_buffered*`, which `archive::extract_rar` avoids.
 rars = { version = "0.10.0", default-features = false }
-zip = { version = "8.6.0", default-features = false, features = ["deflate", "deflate64"] }
+zip = { version = "9.0.5", default-features = false, features = ["deflate", "deflate64"] }
 
 # Reads the real location of a file the Flatpak document portal hands over
 # under an opaque `/run/user/<uid>/doc/<id>/` path (see `util::display_path`).
